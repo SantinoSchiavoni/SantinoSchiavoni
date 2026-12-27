@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <img alt="Santino Schiavoni, Software Engineering student and Product Owner. Backend: Go, TypeScript, NestJS. Frontend: React. Data: PostgreSQL, MongoDB, RabbitMQ. Cloud: AWS, Render, Neon. Delivery: Docker, Terraform, GitHub Actions." src="assets/terminal-light.svg" width="100%">
+  <img alt="Santino Schiavoni, Software Engineering student and Product Owner. Backend: Go, TypeScript, NestJS. Frontend: React. Data: PostgreSQL, MongoDB, RabbitMQ. Cloud: AWS, Hostinger. Delivery: Docker, Terraform, GitHub Actions." src="assets/terminal-light.svg" width="100%">
 </picture>
 
 ### Projects
