@@ -32,6 +32,6 @@
 
 <br>
 
-<img alt="AWS Academy Cloud Foundations" src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-FF9900?style=for-the-badge&labelColor=232F3E">
+<a href="https://www.credly.com/badges/1ac897d9-6e96-4704-8046-e20da05b5cf9/public_url"><img alt="AWS Academy Graduate: Cloud Foundations" src="https://img.shields.io/badge/AWS%20Academy-Cloud%20Foundations-FF9900?style=for-the-badge&labelColor=232F3E"></a>
 <a href="https://www.linkedin.com/in/santino-schiavoni-fraccaroli-9770571b2"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 <a href="https://liveportfoliotracker.com"><img alt="Portfolio Tracker" src="https://img.shields.io/badge/Live%20app-Portfolio%20Tracker-6E56CF?style=for-the-badge"></a>
